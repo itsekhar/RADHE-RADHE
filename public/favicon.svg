@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#FAF6EE" />
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#C8A253" stroke-opacity="0.28" stroke-width="4" />
+  <circle cx="256" cy="256" r="168" fill="#F4ECDC" />
+  <circle cx="256" cy="256" r="168" stroke="#D97724" stroke-opacity="0.18" stroke-width="3" />
+  <!-- Center Lotus Petal -->
+  <path
+    d="M256 122C256 122 308 188 308 258C308 302 284 334 256 346C228 334 204 302 204 258C204 188 256 122 256 122Z"
+    fill="#D97724"
+  />
+  <!-- Inner Left Petal -->
+  <path
+    d="M238 340C194 328 158 292 150 242C146 216 154 184 166 168C194 196 222 246 238 340Z"
+    fill="#E28D3B"
+    fill-opacity="0.92"
+  />
+  <!-- Inner Right Petal -->
+  <path
+    d="M274 340C318 328 354 292 362 242C366 216 358 184 346 168C318 196 290 246 274 340Z"
+    fill="#E28D3B"
+    fill-opacity="0.92"
+  />
+  <!-- Outer Left Petal -->
+  <path
+    d="M224 344C166 340 122 304 108 254C136 248 176 268 224 344Z"
+    fill="#C8A253"
+    fill-opacity="0.82"
+  />
+  <!-- Outer Right Petal -->
+  <path
+    d="M288 344C346 340 390 304 404 254C376 248 336 268 288 344Z"
+    fill="#C8A253"
+    fill-opacity="0.82"
+  />
+  <!-- Sacred Base Arc -->
+  <path
+    d="M172 364C202 380 310 380 340 364"
+    stroke="#8A6329"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-opacity="0.65"
+  />
+  <!-- Bindu -->
+  <circle cx="256" cy="98" r="10" fill="#C8A253" />
+</svg>

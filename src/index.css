@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #FAF6EE;
+  --bg-ivory-deep: #F3EBDC;
+  --surface-card: #FFFDF8;
+  --surface-beige: #F1E7D4;
+  --surface-beige-hover: #E9DCC4;
+  --accent-saffron: #D97724;
+  --accent-saffron-deep: #BE6115;
+  --accent-saffron-soft: rgba(217, 119, 36, 0.12);
+  --accent-gold: #C8A253;
+  --accent-gold-soft: rgba(200, 162, 83, 0.22);
+  --text-brown: #3A2618;
+  --text-brown-muted: #765C47;
+  --text-brown-subtle: #9A816B;
+  --border-warm: rgba(138, 99, 41, 0.16);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+    "Noto Sans Devanagari", "Noto Sans Oriya", system-ui, sans-serif;
+  --font-display: "New York", "Iowan Old Style", Georgia, "Palatino Linotype",
+    "Kohinoor Devanagari", "Noto Serif Devanagari", serif;
+  --font-mantra: "Kohinoor Devanagari", "Kohinoor Oriya", "Noto Sans Devanagari",
+    "Noto Sans Oriya", "Nirmala UI", "Devanagari Sangam MN", "Oriya Sangam MN",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-counter: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "SF Pro Rounded", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-ivory);
+    color: var(--text-brown);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-ivory);
+    color: var(--text-brown);
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+    touch-action: manipulation;
+  }
+
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* Ensure 16px minimum on mobile inputs so iOS Safari never auto-zooms on focus */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mantra {
+  font-family: var(--font-mantra);
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+.font-counter {
+  font-family: var(--font-counter);
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 14px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 20px);
+}
+
+/* Custom subtle scrollbars for modals on small viewports */
+.spiritual-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.spiritual-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.spiritual-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(138, 99, 41, 0.22);
+  border-radius: 9999px;
+}
